@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>موادي.ai - منصتك الذكية لتحضير الدروس</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Inter:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero-section position-relative">
+      <!-- Navigation -->
+       <nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid px-md-5 d-flex justify-content-between align-items-center">
+    
+    <a class="navbar-brand" href="#">
+      <img src="./img/Screenshot 2025-04-02 151859 1.svg" alt="logo">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <div class="search-btn">
+        <i class="fa-solid fa-magnifying-glass fa-sm" style="color: #ffffff;"></i>
+      </div>
+      <ul class="navbar-nav nav-items">
+        <li class="nav-item">
+          <a class="nav-link" href="#">الرئيسية</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            السنه الدراسيه <i class="fa-solid fa-chevron-down ms-1"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">الصف الثالث</a></li>
+            <li><a class="dropdown-item" href="#">الصف الرابع</a></li>
+            <li><a class="dropdown-item" href="#">الصف الخامس</a></li>
+            <li><a class="dropdown-item" href="#">الصف السادس</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">اعرف عنا</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">تواصل معنا</a>
+        </li>
+
+        <li class="nav-item d-lg-none text-center mt-3">
+          <a class="nav-link" href="#">
+            <img src="./img/iconoir_profile-circle.svg" alt="profile" style="width: 40px;">
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <a class="d-none d-lg-block" href="#">
+      <img src="./img/iconoir_profile-circle.svg" alt="profile" style="width: 40px;">
+    </a>
+
+  </div>
+</nav>
+
+      <!-- Main Content -->
+      <div class="container main-content">
+        <div class="row g-4">
+          <!-- Input Form Card -->
+          <div class="col-lg-4 col-12 px-4 px-md-3 " id="inputColumn">
+            <div class="card input-card">
+              <div class="card-body p-4">
+                <!-- Header with Orange Button -->
+                <div
+                  class="d-flex justify-content-between align-items-center mb-4"
+                >
+                  <h3 class="mb-0 text-white">ادخال البيانات</h3>
+                  <button class="orange-circle-btn" id="toggleBtn">
+                    <i class="fa-solid fa-arrow-right fa-lg"></i>
+                  </button>
+                </div>
+
+                <!-- Grade Input -->
+                <div class="mb-4">
+                  <label
+                    class="form-label text-white d-block mb-3"
+                    style="font-size: 1.125rem"
+                    >الصف الدراسي</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control form-control-custom"
+                    placeholder="ادخال الصف الدراسي"
+                  />
+                </div>
+
+                <!-- Customization Options -->
+                <div class="mb-4">
+                  <h4 class="text-white mb-3" style="font-size: 1.5rem">
+                    خيارات التخصيص
+                  </h4>
+                  <div class="toggle-group">
+                    <button class="toggle-item active">مفصل</button>
+                    <button class="toggle-item">مختصر</button>
+                  </div>
+                </div>
+
+                <!-- Teaching Method -->
+                <div class="mb-4">
+                  <h4 class="text-white mb-3" style="font-size: 1.5rem">
+                    طريقة التدريس
+                  </h4>
+                  <div class="text-white">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+    <div class="radio-custom">
+        <input type="radio" id="mixed" name="teaching_method" value="mixed" checked>
+        <span class="checkmark"></span>
+    </div>
+    <label class="form-label mb-0" style="font-weight: 500;">تفاعلية</label>
+</div>
+
+
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                      <div class="radio-custom">
+                        <input
+                          type="radio"
+                          id="mixed"
+                          name="teaching_method"
+                          value="mixed"
+                          checked
+                        />
+                        <label for="mixed" class="checkmark"></label>
+                      </div>
+                      <label class="form-label mb-0" style="font-weight: 500"
+                        >تفاعلية</label
+                      >
+                    </div>
+
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                      <div class="radio-custom">
+                        <input
+                          type="radio"
+                          id="mixed"
+                          name="teaching_method"
+                          value="mixed"
+                          checked
+                        />
+                        <label for="mixed" class="checkmark"></label>
+                      </div>
+                      <label class="form-label mb-0" style="font-weight: 500"
+                        >تفاعلية</label
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Details Textarea -->
+                <div class="mb-4">
+                  <label
+                    class="form-label text-white d-block mb-3"
+                    style="font-size: 1.125rem"
+                    >التفاصيل</label
+                  >
+                  <textarea
+                    class="form-control form-control-custom"
+                    rows="6"
+                    placeholder="ادخل تفاصيل متطلباتك هنا..."
+                  ></textarea>
+                </div>
+
+                <!-- Generate Button -->
+                <button
+                  class="btn btn-primary-custom text-white w-100 d-flex align-items-center justify-content-center gap-2"
+                >
+                  <img src="./img/Group (9).svg" alt="" />
+                  <span>إنشاء خطه الدرس</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Analysis Results Card -->
+          <div class="col-lg-8 col-12 px-4 px-md-0 " id="analysisColumn">
+            <div class="card analysis-card">
+              <div class="card-body p-0 position-relative">
+                <!-- Header -->
+                <div class="d-flex text-white justify-content-between align-items-center p-4">
+                    <div id="analysisHeader" class="d-flex align-items-center">
+  <h2 class="mb-0 ms-2" >نتائج التحليل</h2>
+  </div>
+  <div class="d-flex align-items-center gap-2" >
+    <img src="./img/refresh-circle.svg" alt="" />
+    <span>إعاده التحليل</span>
+  </div>
+</div>
+
+
+                <!-- Analysis Topics Section -->
+                <div class="analysis-topics">
+                  <div class="text-white">
+                    <ul>
+                      <li>
+                        <div class="section-content">
+                          تعريف الطاقة الحرارية وعلاقتها بحركة الجزيئات
+                        </div>
+                      </li>
+                      <li>
+                        <div class="section-content">
+                          قانون انتقال الحرارة وأنواع التوصيل الحراري
+                        </div>
+                      </li>
+                      <li>
+                        <div class="section-content">
+                          العلاقة بين درجة الحرارة والطاقة الحركية للجزيئات
+                        </div>
+                      </li>
+                      <li>
+                        <div class="section-content">
+                          تطبيقات عملية للعزل الحراري في الحياة اليومية
+                        </div>
+                      </li>
+                      <li>
+                        <div class="section-content">
+                          تأثير تغير درجة الحرارة على حالات المادة الثلاث
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Thermal Energy Topics -->
+                <div class="thermal-topics">
+                  <div class="row">
+                    <div class="col-12 text-white">
+                      <div class="mb-4">
+                        <div class="section-title">
+                          ١. مفهوم الطاقة الحرارية
+                        </div>
+                        <ul>
+                          <li>
+                            <div class="section-content">
+                              تعريف الطاقة الحراري
+                            </div>
+                          </li>
+                          <li>
+                            <div class="section-content">
+                              مصادر الطاقة الحرارية
+                            </div>
+                          </li>
+                          <li>
+                            <div class="section-content">
+                              وحدات قياس الطاقة الحرارية
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="mb-4">
+                        <div class="section-title">٢. انتقال الحرارة</div>
+                        <ul>
+                          <li>
+                            <div class="section-content">الحمل الحراري</div>
+                          </li>
+                          <li>
+                            <div class="section-content">الإشعاع الحراري</div>
+                          </li>
+                          <li>
+                            <div class="section-content">التوصيل الحراري</div>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="mb-4">
+                        <div class="section-title">
+                          ٣. تأثيرات الحرارة على المادة
+                        </div>
+                        <ul>
+                          <li>
+                            <div class="section-content">
+                              التمدد والانكماش الحراري
+                            </div>
+                          </li>
+                          <li>
+                            <div class="section-content">
+                              تغير الحالة الفيزيائية
+                            </div>
+                          </li>
+                          <li>
+                            <div class="section-content">
+                              السعة الحرارية النوعية
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Discussion Questions -->
+                <div class="discussion-section">
+                  <div class="text-white">
+                    <div class="mb-3">
+                      <div class="question-title">
+                        ١. كيف تنتقل الحرارة في المواد الصلبة؟
+                      </div>
+                      <div class="question-description">
+                        مناقشة آلية انتقال الحرارة عبر التوصيل في المواد الصلبة،
+                        مع التركيز على دور الإلكترونات الحرة في الفلزات.
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <div class="question-title">
+                        ٢. لماذا تستخدم المواد العازلة في البناء؟
+                      </div>
+                      <div class="question-description">
+                        تحليل أهمية العزل الحراري في المباني من منظور توفير
+                        الطاقة وتحقيق الراحة الحرارية.
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <div class="question-title">
+                        ٣. العلاقة بين الحرارة ودرجة الحرارة
+                      </div>
+                      <div class="question-description">
+                        توضيح الفرق بين مفهومي الحرارة ودرجة الحرارة، وكيف يمكن
+                        لجسمين مختلفين في الكتلة أن يحتويا على كميات مختلفة من
+                        الطاقة الحرارية عند نفس درجة الحرارة.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Introduction Section -->
+                <div class="introduction-section">
+                  <div class="text-white">
+                    <div class="section-title">مقدمة عن الطاقة الحرارية:</div>
+                    <div class="section-content mb-3">
+                      الطاقة الحرارية هي شكل من أشكال الطاقة المرتبطة بحركة
+                      جزيئات المادة. كلما زادت سرعة حركة الجزيئات، زادت الطاقة
+                      الحرارية للمادة. تقاس الطاقة الحرارية بوحدة الجول (J)،
+                      بينما تقاس درجة الحرارة بالدرجة المئوية (°C) أو الكلفن
+                      (K).
+                    </div>
+
+                    <div class="section-title">طرق انتقال الحرارة:</div>
+
+                    <div class="section-content mb-2">
+                      تنتقل الحرارة من الجسم الأعلى درجة حرارة إلى الجسم الأقل
+                      درجة حرارة بثلاث طرق رئيسية:
+                    </div>
+                    <ul>
+                      <li>
+                        <div class="section-content">
+                          التوصيل: انتقال الحرارة عبر المادة نفسها دون انتقال
+                          جزيئاتها، ويحدث غالبا في المواد الصلبة.
+                        </div>
+                      </li>
+                      <li>
+                        <div class="section-content">
+                          الحمل: انتقال الحرارة عن طريق حركة المادة نفسها، ويحدث
+                          في السوائل والغازات.
+                        </div>
+                      </li>
+                      <li>
+                        <div class="section-content">
+                          الإشعاع: انتقال الحرارة على شكل موجات كهرومغناطيسية
+                          دون الحاجة إلى وسط مادي.
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+         <div class="d-flex justify-content-end mt-3">
+      <button class="floating-btn me-3 me-md-0">
+        <i class="fa-solid fa-arrow-up fa-lg"></i>
+      </button>
+      </div>
+      </div>
+
+      <!-- Floating Button -->
+      
+
+      <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row dispay align-items-center justify-content-between mb-4">
+                    <div class="col-auto">
+                    <img src="./img/Screenshot 2025-04-02 151859 1 (1).svg" alt="Logo" class="footer-logo w-100">
+                </div>
+         
+                
+                <div class="col-auto display-6">
+                    <nav class="footer-nav">
+                        <a href="#" class="footer-link">الرئيسية</a>
+                        <a href="#" class="footer-link">السنه الدراسيه</a>
+                        <a href="#" class="footer-link">اعرف عنا</a>
+                        <a href="#" class="footer-link">تواصل معنا</a>
+                    </nav>
+                </div>
+                       <div class="col-auto footer-logo">
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <img src="./img/Social Icons.svg" class="footer-logo" alt="Social">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="./img/Social Icons (1).svg" class="footer-logo" alt="Social">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="./img/Social Icons (3).svg" class="footer-logo" alt="Social">
+                        </a>
+                        <a href="#" class="social-link">
+                            <img src="./img/Social Icons (2).svg" class="footer-logo" alt="Social">
+                        </a>
+                    </div>
+                </div>
+                
+            
+            </div>
+            
+            <hr class="footer-divider">
+            
+            <div class="text-center ">
+                <p class="copyright">جميع الحقوق محفوظة © 2025 موادي.ai</p>
+            </div>
+        </div>
+    </footer>
+
+      <!-- Bootstrap JS -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+      <script>
+        // Toggle functionality
+        document.querySelectorAll(".toggle-item").forEach((item) => {
+          item.addEventListener("click", function () {
+            document
+              .querySelectorAll(".toggle-item")
+              .forEach((i) => i.classList.remove("active"));
+            this.classList.add("active");
+          });
+        });
+
+        // Radio button functionality
+        document.querySelectorAll('input[type="radio"]').forEach((radio) => {
+          radio.addEventListener("change", function () {
+            // Reset all radio indicators
+            document
+              .querySelectorAll(".radio-indicator")
+              .forEach((indicator) => {
+                indicator.style.backgroundColor = "transparent";
+                indicator.style.borderColor = "white";
+              });
+
+            // Set the selected radio indicator
+            if (this.checked) {
+              const indicator = this.nextElementSibling;
+              indicator.style.backgroundColor = "var(--primary-orange)";
+              indicator.style.borderColor = "var(--primary-orange)";
+            }
+          });
+        });
+
+        // Initialize the default checked radio
+        document.addEventListener("DOMContentLoaded", function () {
+          const checkedRadio = document.querySelector(
+            'input[type="radio"]:checked'
+          );
+          if (checkedRadio) {
+            const indicator = checkedRadio.nextElementSibling;
+            indicator.style.backgroundColor = "var(--primary-orange)";
+            indicator.style.borderColor = "var(--primary-orange)";
+          }
+        });
+
+        // Smooth scrolling for floating button
+        document
+          .querySelector(".floating-btn")
+          .addEventListener("click", function () {
+            window.scrollTo({
+              top: 0,
+              behavior: "smooth",
+            });
+          });
+      </script>
+    </section>
+<script>
+  const toggleBtn = document.getElementById('toggleBtn');
+  const inputColumn = document.getElementById('inputColumn');
+  const analysisColumn = document.getElementById('analysisColumn');
+  const analysisHeader = document.getElementById('analysisHeader');
+
+  let isCollapsed = false;
+
+  toggleBtn.addEventListener('click', () => {
+    if (!isCollapsed) {
+      // إخفاء العمود الأول وتوسيع الثاني
+      inputColumn.style.display = 'none';
+      analysisColumn.classList.remove('col-lg-8');
+      analysisColumn.classList.add('col-lg-12');
+
+      // تغيير السهم لليسار
+      toggleBtn.innerHTML = '<i class="fa-solid fa-arrow-left fa-lg"></i>';
+
+      // نقل الزر جنب نتائج التحليل
+      analysisHeader.insertAdjacentElement('afterbegin', toggleBtn);
+    } else {
+      // إظهار العمود الأول وإرجاع الحجم
+      inputColumn.style.display = 'block';
+      analysisColumn.classList.remove('col-lg-12');
+      analysisColumn.classList.add('col-lg-8');
+
+      // تغيير السهم لليمين
+      toggleBtn.innerHTML = '<i class="fa-solid fa-arrow-right fa-lg"></i>';
+
+      // إرجاع الزر إلى مكانه الأصلي جنب إدخال البيانات
+      const inputHeader = document.querySelector('.input-card .d-flex.justify-content-between');
+      inputHeader.appendChild(toggleBtn);
+    }
+    isCollapsed = !isCollapsed;
+  });
+</script>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
